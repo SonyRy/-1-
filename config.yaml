@@ -1,0 +1,10 @@
+oscillator:
+  m: 1
+  k: 1
+  beta: 0.1
+  x0: 6
+
+simulation:
+  t: 100
+  dt: 0.1
+
